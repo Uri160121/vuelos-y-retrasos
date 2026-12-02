@@ -2,6 +2,8 @@
 
 Manejo Masivo de Datos (UPQ) · Uriel Moreno González · IDIA 222 · Prof. José Javier Moya Moya
 
+**Repositorio:** https://github.com/Uri160121/vuelos-y-retrasos
+
 Análisis con **PySpark (DataFrames)** de 1.391.578 vuelos domésticos de EE.UU. (enero a marzo): retrasos por estado,
 ranking de destinos por aeropuerto con Window Functions, consulta SQL y retraso por hora del día.
 
