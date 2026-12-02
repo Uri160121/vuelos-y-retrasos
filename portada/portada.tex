@@ -1,0 +1,46 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\definecolor{upqvino}{RGB}{142,42,61}
+\definecolor{upqazul}{RGB}{27,31,59}
+\setlength{\parindent}{0pt}
+\newcommand{\repo}{REPO_URL}
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[upqvino] ([yshift=-2.2cm,xshift=2.5cm]current page.north west) rectangle ([yshift=-3.4cm,xshift=-2.5cm]current page.north east);
+  \node[white,font=\large\bfseries] at ([yshift=-2.8cm]current page.north) {Universidad Politécnica de Querétaro};
+  \fill[upqazul] ([yshift=2.0cm,xshift=2.5cm]current page.south west) rectangle ([yshift=2.8cm,xshift=-2.5cm]current page.south east);
+\end{tikzpicture}%
+\par\centering
+\vspace*{2.2cm}
+\includegraphics[width=4.6cm]{upq_logo.png}\par
+\vspace{1.0cm}
+{\large\color{upqazul} Manejo Masivo de Datos}\par
+\vspace{0.6cm}
+{\color{upqvino}\rule{0.6\linewidth}{0.8pt}}\par
+\vspace{0.6cm}
+{\fontsize{24}{30}\selectfont\color{upqazul} Proyecto 3:\\[4pt] Vuelos y Retrasos\par}
+\vspace{0.3cm}
+{\color{upqvino} Análisis de retrasos de vuelos en EE.UU. con PySpark\par}
+\vspace{0.6cm}
+{\color{upqvino}\rule{0.6\linewidth}{0.8pt}}\par
+\vspace{1.0cm}
+\begin{tabular}{>{\bfseries\color{upqvino}}r l}
+Alumno:   & Uriel Moreno González \\[2pt]
+Grupo:    & IDIA 222 \\[2pt]
+Profesor: & José Javier Moya Moya \\[2pt]
+Fecha:    & 2 de diciembre de 2026 \\[2pt]
+Repositorio: & \href{\repo}{\texttt{\small\repo}}
+\end{tabular}
+\end{titlepage}
+\end{document}

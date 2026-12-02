@@ -1,0 +1,12 @@
+DATOS/
+venv/
+.venv/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+__pycache__/
+_build/
+*.pyc
+.claude/
+CLAUDE.md
